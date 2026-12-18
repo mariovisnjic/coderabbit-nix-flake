@@ -14,24 +14,24 @@
           config.allowUnfree = true;
         };
 
-        version = "0.9.8";
+        version = "1.0.0";
 
         sources = {
           "x86_64-linux" = {
             platform = "linux-x64";
-            hash = "sha256-Ndcm64J9Jvqe/AAvPiAzegZ9JosnN5qTYS3/0WbmaIU=";
+            hash = "sha256-XO9lpTxu+V+u8uL4xmfl3uWppfFcUhGra4r021QwXLc=";
           };
           "aarch64-linux" = {
             platform = "linux-arm64";
-            hash = "sha256-g8hDg0acp3YSxByJsB0uttNWuXQ5IqmgGD04Khs02qQ=";
+            hash = "sha256-kIT1imUCQ/FtfToO3v9WWf3bL57MAKyWRg3palOyVJY=";
           };
           "x86_64-darwin" = {
             platform = "darwin-x64";
-            hash = "sha256-Sp6aDAYX+aH2c/c6pQUJo5HqxOzESqliXZqocu4XJOA=";
+            hash = "sha256-SuxPipbxQYISOWiEatgptzGvsN7YcXXZjJ47uuSJFUU=";
           };
           "aarch64-darwin" = {
             platform = "darwin-arm64";
-            hash = "sha256-kYHweUa56CCx+XweGUANjmOJGAFWetrDZhKujv5foec=";
+            hash = "sha256-0NE0F4bg/jAzxRJ0bMfZuU5cO98ZAjh9lQW6HbwQX6I=";
           };
         };
 
